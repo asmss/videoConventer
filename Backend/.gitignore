@@ -1,0 +1,19 @@
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+.env
+.env.local
+.env.production
+
+public/download/*
+!public/download/.gitkeep
+
+.DS_Store
+Thumbs.db
+
+logs
+*.log
+
+.dockerignore (opsiyonel, bazen git'te kalması istenir)
